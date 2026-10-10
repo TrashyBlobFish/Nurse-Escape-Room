@@ -4,6 +4,6 @@ public class TestDebug : MonoBehaviour
 {
     void Start()
     {
-        Debug.Log("Test Message!");
+        Debug.Log("Test Message");
     }
 }
