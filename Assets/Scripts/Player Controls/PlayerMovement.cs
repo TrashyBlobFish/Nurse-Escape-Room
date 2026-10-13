@@ -1,12 +1,15 @@
+using Unity.Netcode;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class PlayerMovement : MonoBehaviour
+public class PlayerMovement : NetworkBehaviour
 {
     // Component References
     [Header("Component References")]
+    [SerializeField] private Camera playerCamera; // Reference to the player's camera
     private Rigidbody rb;
     private PlayerInput playerInput;
+    private NetworkObject rootNetworkObject;
 
     // Input Actions
     private InputAction moveAction; // Reference to the Move input action
@@ -29,25 +32,45 @@ public class PlayerMovement : MonoBehaviour
 
     private void Awake()
     {
-        // Assign the component references
+        rootNetworkObject = GetComponent<NetworkObject>();
         rb = GetComponent<Rigidbody>();
         playerInput = GetComponent<PlayerInput>();
+    }
 
-        // Assign the input actions
+    public override void OnNetworkSpawn()
+    {
+        if (!IsOwner)
+        {
+            // Remote copies must not claim any input devices
+            playerInput.enabled = false;
+            if (playerCamera != null) playerCamera.gameObject.SetActive(false);
+            return;
+        }
+
+        // Never let Unity switch this player to a gamepad or other device
+        playerInput.neverAutoSwitchControlSchemes = true;
+
+        // Pair this player with the keyboard and mouse only
+        playerInput.SwitchCurrentControlScheme("Keyboard&Mouse", Keyboard.current, Mouse.current);
+
+        // Grab the action after the scheme is set up
         moveAction = playerInput.actions["Move"];
     }
 
     private void Update()
     {
-        // Get Movement Input
-        GetMoveInput(); // Get raw movement input, apply deadzone, and set horizontalInput and verticalInput
+        if (!IsOwner) return;
 
-        float inputMagnitude = new Vector2(horizontalInput, verticalInput).magnitude;
+        GetMoveInput();
+
+        Debug.Log($"scheme: {playerInput.currentControlScheme} | map: {playerInput.currentActionMap?.name} | " +
+                  $"raw: {moveAction.ReadValue<Vector2>()} | kinematic: {rb.isKinematic}");
     }
 
     private void FixedUpdate()
     {
-        // Handle player movement
+        if (!IsOwner) return;
+
         MovePlayer();
     }
 
