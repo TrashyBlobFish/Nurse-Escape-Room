@@ -63,8 +63,7 @@ public class PlayerMovement : NetworkBehaviour
 
         GetMoveInput();
 
-        Debug.Log($"scheme: {playerInput.currentControlScheme} | map: {playerInput.currentActionMap?.name} | " +
-                  $"raw: {moveAction.ReadValue<Vector2>()} | kinematic: {rb.isKinematic}");
+        
     }
 
     private void FixedUpdate()
