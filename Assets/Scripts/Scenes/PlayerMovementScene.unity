@@ -909,6 +909,22 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: f975689de1ed1fd48a8e9468140d5971, type: 2}
+    - target: {fileID: -1626177778573304261, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f975689de1ed1fd48a8e9468140d5971, type: 2}
+    - target: {fileID: -1626177778573304261, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ff8034f65082b3b459fc7bcece196bbe, type: 2}
+    - target: {fileID: 708251238024296584, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f975689de1ed1fd48a8e9468140d5971, type: 2}
+    - target: {fileID: 708251238024296584, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ff8034f65082b3b459fc7bcece196bbe, type: 2}
     - target: {fileID: 919132149155446097, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
       propertyPath: m_Name
       value: Medical Tent high poly (1)
