@@ -185,7 +185,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 34240edcef41e7f44bcc7fb35d862ce8, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -845,6 +845,87 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 529602643}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &542347362
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.2416
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.2416
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.2416
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.0459
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.3397795
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 20.77
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4029320907300473705, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f975689de1ed1fd48a8e9468140d5971, type: 2}
+    - target: {fileID: 919132149155446097, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: m_Name
+      value: Medical Tent high poly (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 2129373367720371805, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f975689de1ed1fd48a8e9468140d5971, type: 2}
+    - target: {fileID: 2129373367720371805, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ff8034f65082b3b459fc7bcece196bbe, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: db90bbb1eb78bc7419f4bef181c5123a, type: 3}
 --- !u!1001 &651383793
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1952,6 +2033,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf45384ea23dcef4d8da10171bb8e3bf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+  ShowTopMostFoldoutHeaderGroup: 1
+  playerCamera: {fileID: 0}
   maxTargetSpeed: 4
   accelerationForce: 15
   decelerationForce: 10
@@ -2318,3 +2401,4 @@ SceneRoots:
   - {fileID: 283476557}
   - {fileID: 326331742}
   - {fileID: 2014819166}
+  - {fileID: 542347362}
