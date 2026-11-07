@@ -89,6 +89,10 @@ public class Carrier : NetworkBehaviour
         {
             var p = h.GetComponentInParent<Pickable>();
             if (p == null || p.InHand) continue;   // never take from a hand
+
+            var inSlot = p.GetComponentInParent<Slot>();
+            if (inSlot != null && inSlot.IsLocked) continue;   // solved and locked
+
             float d = (p.transform.position - holdPoint.position).sqrMagnitude;
             if (d < bestDist) { best = p; bestDist = d; }
         }

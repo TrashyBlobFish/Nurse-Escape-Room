@@ -4,7 +4,8 @@ using UnityEngine;
 public class Pickable : NetworkBehaviour
 {
     public const ulong NoHolder = ulong.MaxValue;
-    public string itemType = "Generic";
+    public string itemType = "Card";   // compatibility: which slots it physically fits
+    public string itemId = "";            // identity: which exact item this is (e.g. "BrassKey")
 
     // Who is carrying it in their hand (NoHolder = nobody). Only the server writes this.
     public NetworkVariable<ulong> HolderId = new(NoHolder);
