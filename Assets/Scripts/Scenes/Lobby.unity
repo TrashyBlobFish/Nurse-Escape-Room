@@ -4031,6 +4031,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SpectatorCamera
       objectReference: {fileID: 0}
+    - target: {fileID: 8969196394498454698, guid: 16aacc6a51870a343be3883beedc46fd, type: 3}
+      propertyPath: m_RendererIndex
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
